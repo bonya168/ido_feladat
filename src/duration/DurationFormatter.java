@@ -44,7 +44,10 @@ public class DurationFormatter {
                 sb.append(components.get(i)).append(", ");
             }
             sb.delete(sb.length() - 2, sb.length()); // Remove trailing ", "
-            sb.append(" " + Translations.getAnd(language) + " ").append(components.get(size - 1));
+            sb.append(" ")
+                    .append(Translations.getAnd(language))
+                    .append(" ")
+                    .append(components.get(size - 1));
             return sb.toString();
 
         }
